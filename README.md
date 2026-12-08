@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou o Samuel 👋
 
-<!--
-**SamuelDesenvolvedor/SamuelDesenvolvedor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) em Santo André - SP.
+Trabalho com **desenvolvimento de sites** e **dashboards em Power BI**.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Sites institucionais responsivos para pequenos negócios
+- Dashboards em Power BI
+- Back-end básico com JavaScript, SQL e APIs
+
+## Projeto em destaque
+
+**[Site Emanoel Corretora de Seguros](https://emanoelseguros.com.br)**
+
+Site institucional com menu mobile, modo escuro, formulário integrado ao WhatsApp, política de privacidade (LGPD) e SEO básico. Publicado com GitHub Pages, domínio próprio e HTTPS.
+
+Repositório: [site-emanuel](https://github.com/SamuelDesenvolvedor/site-emanuel)
+
+## Tecnologias
+
+HTML · CSS · JavaScript · SQL · Python · Power BI · Git/GitHub
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/samuel-leme-7a1a84247/)
